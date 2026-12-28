@@ -1,0 +1,24 @@
+{
+    "version": "0.6.0",
+    "description": "Disk usage analyzer with a treemap view and built-in file management.",
+    "homepage": "https://homestead.systems/timberstat",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/the-homestead/TimberStat/releases/download/v0.6.0/TimberStat-0.6.0-windows-x64-portable.zip",
+            "hash": "2063b5367d1d3a9faad658f42ced03e5240a1c653dee507783ddb7f875d0ed45"
+        }
+    },
+    "bin": "timberstat.exe",
+    "shortcuts": [["timberstat.exe", "TimberStat"]],
+    "persist": "data",
+    "checkver": { "github": "https://github.com/the-homestead/TimberStat" },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/the-homestead/TimberStat/releases/download/v$version/TimberStat-$version-windows-x64-portable.zip"
+            }
+        },
+        "hash": { "url": "$baseurl/SHA256SUMS.txt" }
+    }
+}
