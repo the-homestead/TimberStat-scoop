@@ -19,6 +19,7 @@
                 "url": "https://github.com/the-homestead/TimberStat/releases/download/v$version/TimberStat-$version-windows-x64-portable.zip"
             }
         },
-        "hash": { "url": "$baseurl/SHA256SUMS.txt" }
+        "hash": { "url": "$baseurl/SHA256SUMS.txt" },
+        "bin": ["timberstat.exe", "timberstat-cli.exe"]
     }
 }

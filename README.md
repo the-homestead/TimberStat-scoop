@@ -61,7 +61,7 @@ See the [full feature list](https://github.com/the-homestead/TimberStat#features
 - **Your settings survive updates.** The portable build keeps settings, logs and Fast-scan helper files in a `data` folder beside the app. Scoop persists that folder, so `scoop update` keeps them.
 - **Updates come from Scoop.** The portable build doesn't update itself. This bucket checks for new TimberStat releases every few hours, so `scoop update timberstat` gets them.
 - **Verified downloads.** Scoop checks each download against the SHA-256 hash in the manifest, taken from the release's `SHA256SUMS.txt`. You can also check a file yourself with `gh attestation verify <file> --repo the-homestead/TimberStat`.
-- **Command line tool.** `timberstat-cli` ships with the Windows installers, not the portable zip, so this package installs the app only.
+- **Command line tool.** This package puts `timberstat-cli` on your PATH from the first release after 0.6.0. Version 0.6.0 has the app only.
 - **Early beta.** Windows 10 and 11 are supported. Builds are not code-signed, so if Windows SmartScreen warns, choose **More info**, then **Run anyway**.
 
 ## Links
